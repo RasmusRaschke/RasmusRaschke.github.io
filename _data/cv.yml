@@ -11,8 +11,12 @@
 - title: Education
   type: time_table
   contents:
+    - title: Master's Degree (ongoing)
+      institution: University of Hamburg, Hamburg, Germany
+      year: 2027 (expected)
+      description: "M. Sc. Mathematical Physics"
     - title: Bachelor's Degree
-      institution: University of Hamburg, Hamburg, Deutschland
+      institution: University of Hamburg, Hamburg, Germany
       year: 2025
       description: "B. Sc. Nano Science (Final Grade: 1.2)"
     - title: A levels
@@ -39,9 +43,9 @@
         - Grading for Mathematics for Nano Scientists A
     - title: Student Assistant
       institution: University of Hamburg, AK Wiesendanger, Germany
-      year: 2025 - now
+      year: 2025 - 2026
       description:
-        - Research work on analytical mechanics and electrodynamics
+        - Research work on analytical mechanics and dynamical systems
         - Programming in C++ and Python
 
 - title: Honors and Awards
@@ -54,4 +58,4 @@
 - title: Other Interests
   type: list
   contents:
-    - <u>Hobbies:</u> reading, language learning, running, kendo, bouldering
+    - <u>Hobbies:</u> languages and linguistics, philosophy, running, kendo, bouldering
