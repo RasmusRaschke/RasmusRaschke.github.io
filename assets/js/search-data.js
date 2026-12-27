@@ -46,7 +46,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "You can find completed lecture notes and material I wrote here. Also, some additional topics for tutorials I organize may appear.",
+          description: "You can find lecture notes and adjacent stuff here. Also, some additional topics for tutorials I organize may appear.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -67,7 +67,7 @@ ninja.data = [{
               },
             },{id: "projects-kokuyouwiki",
           title: 'KokuyouWiki',
-          description: "My personal Japanese wiki.",
+          description: "A collection of my Japanese notes.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/kokuyouwiki/";
             },},{id: "projects-magsphere",
@@ -77,12 +77,12 @@ ninja.data = [{
               window.location.href = "/projects/magsphere/";
             },},{id: "projects-mywiki",
           title: 'MyWiki',
-          description: "My personal math wiki.",
+          description: "Collection of my math notes.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mywiki/";
             },},{id: "projects-ribodyn",
           title: 'ribodyn',
-          description: "RIgid BOdy DYNamics package",
+          description: "RIgid BOdy DYNamics",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ribodyn/";
             },},{
@@ -105,6 +105,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0009-0001-1490-3687", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/https://www.researchgate.net/profile/Rasmus-Raschke?ev=prf_overview/", "_blank");
         },
       },{
         id: 'social-rss',
